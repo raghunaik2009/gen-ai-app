@@ -1,0 +1,13 @@
+python-multipart
+fastapi
+uvicorn
+pandas
+dotenv
+openpyxl
+sqlalchemy
+langchain
+langchain-core
+langchain-openai
+azure-storage-blob
+xlsxwriter
+pyodbc
